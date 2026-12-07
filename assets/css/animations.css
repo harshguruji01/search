@@ -1,0 +1,57 @@
+/* Guru Search - Animations */
+
+@keyframes gs-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gs-shimmer {
+  0% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.55;
+  }
+}
+
+@keyframes gs-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.spinner {
+  animation: gs-spin 0.75s linear infinite;
+}
+
+.skeleton-line,
+.skeleton-image-card {
+  animation: gs-shimmer 1.3s ease-in-out infinite;
+}
+
+.result-item,
+.image-card {
+  animation: gs-fade-in 0.2s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner,
+  .skeleton-line,
+  .skeleton-image-card,
+  .result-item,
+  .image-card {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

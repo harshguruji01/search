@@ -1,0 +1,95 @@
+/* Guru Search - Responsive Breakpoints */
+
+@media (max-width: 960px) {
+  .image-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .nav-wrapper {
+    gap: 0.4rem;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    order: 3;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 0.65rem;
+    margin-top: 0.5rem;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-link {
+    border-radius: var(--radius-sm);
+    padding: 0.55rem 0.75rem;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-stage {
+    padding: 1.5rem 1rem 2.5rem;
+  }
+
+  .search-stage--home {
+    padding-top: 2rem;
+  }
+
+  .search-bar {
+    padding: 0.3rem 0.45rem 0.3rem 0.85rem;
+    min-height: 48px;
+  }
+
+  .search-submit-inline {
+    padding: 0 0.85rem;
+    font-size: 0.85rem;
+  }
+
+  .search-actions-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-actions-row .btn {
+    width: 100%;
+  }
+
+  .search-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 400px) {
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+}

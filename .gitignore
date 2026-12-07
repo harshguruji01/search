@@ -1,0 +1,18 @@
+# Private configuration (never commit real secrets)
+config/config.php
+.env
+*.local.php
+
+# Runtime cache and logs
+storage/cache/*
+!storage/cache/.htaccess
+!storage/cache/.gitkeep
+storage/logs/*
+!storage/logs/.htaccess
+!storage/logs/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
