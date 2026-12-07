@@ -6,6 +6,8 @@
 
 declare(strict_types=1);
 
+@ini_set('display_errors', '0');
+
 if (basename($_SERVER['SCRIPT_FILENAME'] ?? '') === 'bootstrap.php') {
     http_response_code(403);
     exit('Forbidden');
@@ -54,7 +56,7 @@ function gs_send_api_headers(): void
 /**
  * Emit a JSON response and terminate.
  */
-function gs_json_response(array $payload, int $statusCode = 200): never
+function gs_json_response(array $payload, int $statusCode = 200): void
 {
     gs_send_api_headers();
     http_response_code($statusCode);
@@ -65,7 +67,7 @@ function gs_json_response(array $payload, int $statusCode = 200): never
 /**
  * Emit a standardized error response.
  */
-function gs_json_error(string $code, string $message, int $statusCode = 400, array $extra = []): never
+function gs_json_error(string $code, string $message, int $statusCode = 400, array $extra = []): void
 {
     $error = array_merge([
         'code' => $code,
