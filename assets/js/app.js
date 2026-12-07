@@ -58,7 +58,7 @@
     function updateImagesLink(q) {
       if (!switchToImagesLink) return;
       const clean = (q || '').trim();
-      switchToImagesLink.href = clean ? '/images.html?q=' + encodeURIComponent(clean) : '/images.html';
+      switchToImagesLink.href = clean ? '/images/?q=' + encodeURIComponent(clean) : '/images/';
     }
 
     function showValidation(msg) {
@@ -135,7 +135,7 @@
         if (safeFilter && safeFilter.value !== 'active') params.set('safe', safeFilter.value);
         if (dateFilter && dateFilter.value) params.set('dateRestrict', dateFilter.value);
         if (regionFilter && regionFilter.value !== 'us') params.set('gl', regionFilter.value);
-        window.history.pushState({ q, start }, '', '/index.html?' + params.toString());
+        window.history.pushState({ q, start }, '', '/?' + params.toString());
       }
 
       loadingEl.hidden = false;
@@ -425,7 +425,7 @@
       e.preventDefault();
       const q = (input.value || '').trim();
       if (q) {
-        window.location.href = '/index.html?q=' + encodeURIComponent(q);
+        window.location.href = '/?q=' + encodeURIComponent(q);
       } else {
         input.focus();
       }

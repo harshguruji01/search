@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Guru Search</title>
+  <meta name="description" content="How Guru Search handles search queries, local browser history, server cache, and privacy.">
+  <link rel="canonical" href="https://search.webguruji.online/privacy/">
+  <meta property="og:title" content="Privacy Policy — Guru Search">
+  <meta property="og:description" content="Privacy practices for Guru Search by HarshGuruJi.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://search.webguruji.online/privacy/">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/animations.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <script src="/assets/js/theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/">
+        <img class="brand-logo" src="/assets/images/logo.svg" alt="" width="32" height="32">
+        <span class="brand-wordmark">Guru <span>Search</span></span>
+      </a>
+      <div class="nav-wrapper">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links" id="primaryNav" data-nav-links>
+            <li><a class="nav-link" href="/">Web Search</a></li>
+            <li><a class="nav-link" href="/images/">Images</a></li>
+            <li><a class="nav-link" href="/about/">About</a></li>
+            <li><a class="nav-link" href="/help/">Help</a></li>
+            <li><a class="nav-link active" href="/privacy/" aria-current="page">Privacy</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+          <span data-theme-icon aria-hidden="true">🌙</span>
+          <span data-theme-label>Dark</span>
+        </button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <article class="page-container prose">
+      <header class="page-header">
+        <h1>Privacy Policy</h1>
+        <p class="page-lead">Transparent details about how Guru Search processes your searches and browser storage.</p>
+      </header>
+
+      <h2>1. Search Query Processing</h2>
+      <p>
+        When you enter a query on Guru Search, the query and selected options (such as SafeSearch, region, or time filter)
+        are sent to our PHP backend at <code>/api/search.php</code>, which forwards the request to the configured third-party
+        search provider API (SerpApi or Google Custom Search JSON API) to retrieve results.
+      </p>
+
+      <h2>2. Local Browser Storage (History &amp; Theme)</h2>
+      <p>
+        Guru Search stores two preferences locally in your browser's <code>localStorage</code>:
+      </p>
+      <ul>
+        <li><strong>Theme preference</strong> (<code>gs_theme</code>): remembers whether you selected Light or Dark mode.</li>
+        <li><strong>Recent searches</strong> (<code>gs_recent_searches</code>): stores up to your 8 most recent queries locally on your device so you can re-run them quickly. This data never leaves your browser except when you click a query to search it.</li>
+      </ul>
+      <p>
+        You can delete your recent search history at any time using the <strong>Clear history</strong> button on the homepage,
+        or by clearing your browser's site data.
+      </p>
+
+      <h2>3. Cookies &amp; Analytics</h2>
+      <p>
+        Guru Search does not set tracking cookies and does not include third-party advertising or analytics scripts by default.
+      </p>
+
+      <h2>4. Server-Side Cache &amp; Rate Limiting</h2>
+      <p>
+        To improve speed and prevent abuse:
+      </p>
+      <ul>
+        <li><strong>Response caching:</strong> Successful search responses may be cached temporarily on the server (default: 15 minutes, using a SHA-256 hash of query parameters) and automatically expire.</li>
+        <li><strong>Rate limiting:</strong> Requests are rate-limited using a salted cryptographic hash (HMAC-SHA256) of the client IP address for a short rolling window (default: 60 seconds). Raw IP addresses are not stored in application rate-limit files.</li>
+        <li><strong>Error logs:</strong> Operational errors may be logged on the server with sensitive query parameters redacted.</li>
+      </ul>
+
+      <h2>5. External Links</h2>
+      <p>
+        Clicking a search result opens the external destination website in a new tab with <code>rel="noopener noreferrer"</code>.
+        External websites have their own privacy policies and practices.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Guru Search by HarshGuruJi &middot; search.webguruji.online</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/about/">About</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/help/">Help</a>
+        <a href="/contact/">Contact</a>
+        <a href="/sitemap/">Sitemap</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -2,7 +2,7 @@
   "name": "Guru Search",
   "short_name": "Guru Search",
   "description": "Fast, clean, privacy-respecting web and image search by HarshGuruJi.",
-  "start_url": "/index.html",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",

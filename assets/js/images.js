@@ -42,7 +42,7 @@
     function updateWebLink(q) {
       if (!webModeLink) return;
       const clean = (q || '').trim();
-      webModeLink.href = clean ? '/index.html?q=' + encodeURIComponent(clean) : '/index.html';
+      webModeLink.href = clean ? '/?q=' + encodeURIComponent(clean) : '/';
     }
 
     function showValidation(msg) {
@@ -197,7 +197,7 @@
         if (start > 1) params.set('start', String(start));
         if (safeSelect && safeSelect.value !== 'active') params.set('safe', safeSelect.value);
         if (glSelect && glSelect.value !== 'us') params.set('gl', glSelect.value);
-        window.history.pushState({ q: clean, start }, '', '/images.html?' + params.toString());
+        window.history.pushState({ q: clean, start }, '', '/images/?' + params.toString());
       }
 
       document.title = clean + ' - Images - Guru Search';
