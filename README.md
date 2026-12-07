@@ -19,7 +19,8 @@ It uses a lightweight HTML5, CSS3, and Vanilla JavaScript frontend paired with a
 ├── contact.html                  # Contact form
 ├── 404.html                      # Custom 404 page with search bar
 ├── robots.txt                    # Crawler directives
-├── sitemap.xml                   # XML sitemap
+├── /sitemap/
+│   └── index.html                # HTML Sitemap (/sitemap/)
 ├── favicon.ico                   # Legacy ICO favicon
 ├── manifest.json                 # Web app manifest
 ├── .htaccess                     # Apache security headers, HTTPS & access rules
