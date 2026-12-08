@@ -3,3 +3,5 @@ Allow: /
 Disallow: /api/
 Disallow: /config/
 Disallow: /storage/
+
+Sitemap: https://search.webguruji.online/sitemap.xml
